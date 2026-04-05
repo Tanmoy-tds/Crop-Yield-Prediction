@@ -1,0 +1,41 @@
+State_Name,District_Name,Crop_Year,Season,Crop,Area,Production
+Karnataka,DistrictA,2018,Kharif,Rice,1200,3600
+Karnataka,DistrictB,2019,Rabi,Wheat,1500,4200
+Karnataka,DistrictC,2020,Kharif,Maize,1800,5000
+Karnataka,DistrictA,2021,Rabi,Rice,1600,4800
+Karnataka,DistrictD,2022,Kharif,Cotton,2000,3500
+Gujarat,DistrictA,2018,Kharif,Rice,1100,3300
+Gujarat,DistrictB,2019,Rabi,Wheat,1400,4100
+Gujarat,DistrictC,2020,Kharif,Maize,1700,4700
+Gujarat,DistrictD,2021,Rabi,Rice,1500,4500
+Gujarat,DistrictE,2022,Kharif,Cotton,2100,3800
+Bihar,DistrictA,2018,Kharif,Rice,1000,3100
+Bihar,DistrictB,2019,Rabi,Wheat,1300,3900
+Bihar,DistrictC,2020,Kharif,Maize,1600,4400
+Bihar,DistrictD,2021,Rabi,Rice,1400,4200
+Bihar,DistrictE,2022,Kharif,Cotton,2000,3400
+Andhra Pradesh,DistrictA,2018,Kharif,Rice,2000,6200
+Andhra Pradesh,DistrictB,2019,Rabi,Wheat,2100,6500
+Andhra Pradesh,DistrictC,2020,Kharif,Maize,2300,7000
+Andhra Pradesh,DistrictD,2021,Rabi,Rice,2200,6800
+Andhra Pradesh,DistrictE,2022,Whole Year,Sugarcane,4000,18000
+Madhya Pradesh,DistrictA,2018,Kharif,Cotton,2100,3600
+Madhya Pradesh,DistrictB,2019,Rabi,Wheat,1900,5400
+Madhya Pradesh,DistrictC,2020,Kharif,Maize,2000,5800
+Madhya Pradesh,DistrictD,2021,Rabi,Rice,1700,4900
+Madhya Pradesh,DistrictE,2022,Kharif,Cotton,2200,3700
+Punjab,DistrictA,2018,Rabi,Wheat,2500,9000
+Punjab,DistrictB,2019,Kharif,Rice,2400,8800
+Punjab,DistrictC,2020,Rabi,Wheat,2600,9200
+Punjab,DistrictD,2021,Kharif,Rice,2300,8500
+Punjab,DistrictE,2022,Rabi,Wheat,2700,9500
+Tamil Nadu,DistrictA,2018,Kharif,Rice,1800,5500
+Tamil Nadu,DistrictB,2019,Rabi,Wheat,1600,4700
+Tamil Nadu,DistrictC,2020,Kharif,Maize,1700,4900
+Tamil Nadu,DistrictD,2021,Rabi,Rice,1900,5800
+Tamil Nadu,DistrictE,2022,Kharif,Cotton,2100,3600
+West Bengal,DistrictA,2018,Kharif,Rice,2200,7200
+West Bengal,DistrictB,2019,Rabi,Wheat,2000,6000
+West Bengal,DistrictC,2020,Kharif,Maize,2100,6300
+West Bengal,DistrictD,2021,Rabi,Rice,2300,7400
+West Bengal,DistrictE,2022,Kharif,Cotton,2400,4100
