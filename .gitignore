@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+
+# Node
+crop-yield-frontend/node_modules/
+crop-yield-frontend/build/
+
+# Model (large binary — add manually or use Git LFS)
+backend/model/crop_yield_model.pkl
